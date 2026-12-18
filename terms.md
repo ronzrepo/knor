@@ -1,29 +1,57 @@
-Terms of Service for Knor
-Last updated: December 18, 2026
-By adding Knor (“the Bot”) to a Discord server or using any of its commands, you agree to these Terms of Service (“Terms”). If you do not agree, please remove the Bot from your server and stop using it.
-1. About the Bot
-Knor is a Discord bot operated by Norze (“we”, “us”, “the developer”). The Bot provides [short description of what your bot does, e.g. moderation tools, music playback, games, utilities] to Discord servers and their members.
-2. Eligibility
-You must follow Discord’s own Terms of Service and Community Guidelines to use the Bot. You must meet Discord’s minimum age requirement in your country. If you add the Bot to a server, you confirm that you have the permissions needed to do so.
-3. Acceptable Use
-You agree not to:
-• Use the Bot to harass, threaten, or harm others, or to share illegal, hateful, or sexually explicit content involving minors.
-• Attempt to exploit, hack, overload, or disrupt the Bot or its hosting infrastructure.
-• Abuse commands to spam users or servers, or use automation (such as self-bots or scripts) to flood the Bot with requests.
-• Reverse engineer, copy, or resell the Bot without our written permission.
-• Use the Bot in any way that violates Discord’s Terms of Service, Community Guidelines, or any applicable law.
-Server owners are responsible for how the Bot is used within their servers.
-4. Data and Privacy
-The Bot may process certain data in order to work, such as Discord user IDs, server IDs, channel IDs, role IDs, and message content related to commands. How we collect, use, and store data is described in our Privacy Policy: [Privacy Policy link].
-5. Availability and Changes
-The Bot is provided free of charge and on a best-effort basis. We do not guarantee that it will be available at all times, free of errors, or free of interruptions. We may add, change, or remove features, or shut the Bot down, at any time and without notice.
-6. Termination
-We may restrict or block any user or server from using the Bot, at any time and for any reason, including violations of these Terms. You may stop using the Bot at any time by removing it from your server.
-7. Disclaimer of Warranties
-The Bot is provided “as is” and “as available”, without warranties of any kind, either express or implied. We do not promise that the Bot will meet your needs or that its output will be accurate or reliable.
-8. Limitation of Liability
-To the fullest extent permitted by law, we are not liable for any indirect, incidental, or consequential damages, or for any loss of data, profits, or server content, arising from your use of the Bot or your inability to use it.
-9. Changes to These Terms
-We may update these Terms from time to time. The “Last updated” date above shows the latest version. By continuing to use the Bot after changes are posted, you accept the updated Terms.
-10. Contact
-If you have questions about these Terms, contact us through our support server: https://discord.gg/pBYW5fTNYu.
+# Privacy Policy for Knor
+
+*Last updated: December 18, 2026*
+
+This Privacy Policy explains what information Knor ("the Bot"), operated by Norze ("we", "us"), collects, how we use it, and the choices you have. By using the Bot, you agree to this policy. If you do not agree, please remove the Bot from your server and stop using it.
+
+## 1. Information We Collect
+
+When you use the Bot, we may process the following information provided by Discord:
+
+- **Account identifiers:** your Discord user ID and username.
+- **Server information:** server (guild) IDs and names, channel IDs, and role IDs.
+- **Command and message data:** the content of commands you send to the Bot, and message content only where a feature needs it to work.
+- **Settings and usage data:** configuration choices made by server administrators, and basic usage information such as which commands are used.
+
+We do not collect passwords, payment information, or direct messages between other users. We do not knowingly collect personal information beyond what Discord makes available to bots.
+
+## 2. How We Use Information
+
+We use this information to:
+
+- Operate and provide the Bot's features.
+- Save server settings and user data that features rely on.
+- Fix bugs, prevent abuse, and keep the Bot secure.
+- Improve and develop the Bot.
+
+We do not sell your information, and we do not use it for advertising.
+
+## 3. Data Storage and Retention
+
+Data is stored on servers we control and kept only as long as needed to run the Bot. Server settings are generally kept while the Bot remains in a server. Temporary data, such as message content used to process a command, is not stored longer than necessary. We aim to reasonably protect stored data, but no system is completely secure.
+
+## 4. Sharing of Information
+
+We do not share your information with third parties, except:
+
+- **When required by law**, or to respond to valid legal requests.
+- **To protect rights and safety**, including preventing fraud, abuse, or violations of our Terms of Service.
+- **With service providers** that host or support the Bot, who may process data on our behalf.
+
+The Bot runs on Discord, and Discord's own [Privacy Policy](https://discord.com/privacy) applies to your use of Discord itself.
+
+## 5. Your Choices and Rights
+
+You can ask us to delete the data we hold about you or about your server, or to tell you what we have stored. To make a request, contact us using the details below. Server administrators can also remove the Bot at any time, which stops further data collection from that server.
+
+## 6. Children's Privacy
+
+The Bot is intended for people who meet Discord's minimum age requirement. We do not knowingly collect information from anyone under that age. If you believe a child has provided us with data, contact us and we will delete it.
+
+## 7. Changes to This Policy
+
+We may update this Privacy Policy from time to time. The "Last updated" date above shows the latest version. By continuing to use the Bot after changes are posted, you accept the updated policy.
+
+## 8. Contact
+
+If you have questions or want to make a data request, contact Norze through our support server: https://discord.gg/pBYW5fTNYu
