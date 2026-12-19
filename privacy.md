@@ -6,7 +6,7 @@ By adding Knor ("the Bot") to a Discord server or using any of its commands, you
 
 ## 1. About the Bot
 
-Knor is a Discord bot operated by Norze ("we", "us", "the developer"). The Bot provides [short description of what your bot does, e.g. moderation tools, music playback, games, utilities] to Discord servers and their members.
+Knor is a Discord bot operated by Norze. The Bot provides a mix of everything to Discord servers and their members.
 
 ## 2. Eligibility
 
@@ -26,7 +26,7 @@ Server owners are responsible for how the Bot is used within their servers.
 
 ## 4. Data and Privacy
 
-The Bot may process certain data in order to work, such as Discord user IDs, server IDs, channel IDs, role IDs, and message content related to commands. How we collect, use, and store data is described in our Privacy Policy: [Privacy Policy](PASTE-YOUR-PRIVACY-POLICY-URL-HERE).
+The Bot may process certain data in order to work, such as Discord user IDs, server IDs, channel IDs, role IDs, and message content related to commands. How we collect, use, and store data is described in our Privacy Policy.
 
 ## 5. Availability and Changes
 
